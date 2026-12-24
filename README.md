@@ -4,11 +4,7 @@ Jogo estilo Bomberman em **Python + Pygame**, com pixel art e temática do folcl
 
 Uma névoa sombria despertou a fúria antiga da mata e as entidades protetoras perderam o controle. Como o último Guardião da Mata, você usa sementes explosivas mágicas — frutos de urucum e guaraná — para abrir caminho, purificar a floresta e acalmar os espíritos corrompidos.
 
-## Jogar agora
-
-🎮 **[Jogar no navegador](https://guilherme-foliveira.github.io/guardiao-da-mata/)** — sem instalar nada.
-
-## Como rodar a versão em Python
+## Como rodar
 
 ```bash
 pip install -r requirements.txt
