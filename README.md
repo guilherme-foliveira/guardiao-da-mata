@@ -6,7 +6,9 @@ Uma névoa sombria despertou a fúria antiga da mata e as entidades protetoras p
 
 ## Jogar agora
 
-🎮 **[Jogar no navegador](https://guilherme-foliveira.github.io/guardiao-da-mata/)** — sem instalar nada.
+🎮 **[Jogar no computador](https://guilherme-foliveira.github.io/guardiao-da-mata/)** — sem instalar nada.
+
+📱 **[Jogar no celular](https://guilherme-foliveira.github.io/guardiao-da-mata/assets/mobile.html)** — versão com controles de toque.
 
 ## Como rodar a versão em Python
 
